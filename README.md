@@ -141,3 +141,11 @@ Close the game, then delete from your mods folder:
 - the files starting `fly_`, `glide_` and `grap_` in `scripts\vi_emotes\poses`
 
 If the installer replaced any file, the old copy is in a `batman-backup-` folder inside your mods folder.
+
+## Credits
+
+- **Batman: Arkham Knight**, developed by **Rocksteady Studios** and published by **Warner Bros. Games**. The Batman and Robin models and textures, the glide and grapnel motions and sounds, and the shape of the gliding cape come from that game.
+- Batman and Robin are characters of **DC**.
+- The mods listed under "you must install first" belong to their own authors.
+
+This is an unofficial fan mod, not made or endorsed by Rocksteady Studios, Warner Bros. or DC. All rights in their material stay with them.
