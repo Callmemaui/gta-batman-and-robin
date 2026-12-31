@@ -24,14 +24,27 @@ SOFTWARE.
 
 What this license covers
 
-Only the cape physics code in this folder: plugin8.c, cape.h, skirt.h, robe.h,
-bat/bat.c, bat/cape.h, rob/rob.c and rob/cape.h.
+This license does NOT cover this whole repository. It covers only these files of
+the cape physics code, and nothing else here:
 
-Not covered, and no permission is given for them:
+- source/cape_physics/plugin8.c
+- source/cape_physics/cape.h
+- source/cape_physics/skirt.h
+- source/cape_physics/robe.h
+- source/cape_physics/bat/bat.c
+- source/cape_physics/bat/cape.h
+- source/cape_physics/rob/rob.c
+- source/cape_physics/rob/cape.h
 
-- bat/wing.h and rob/wing.h, the gliding wing shape traced from
-  Batman: Arkham Knight (Rocksteady Studios, Warner Bros. Games).
-- bones.h, bones_robe.h, bones_skirt.h, bat/bones.h and rob/bones.h, data
-  generated from character models that come from other games.
-- Any other material from any game, and any character, name or trademark.
+"The Software" above means those files only. No permission is given for anything
+else, including:
+
+- source/cape_physics/bat/wing.h and source/cape_physics/rob/wing.h, the gliding
+  wing shape traced from Batman: Arkham Knight (Rocksteady Studios, Warner Bros.
+  Games).
+- source/cape_physics/bones.h, bones_robe.h, bones_skirt.h, bat/bones.h and
+  rob/bones.h, data generated from character models that come from other games.
+- The characters, models, sounds, motions and scripts in mods/, the installer
+  and the other files in this repository.
+- Any material from any game, and any character, name or trademark.
 - A built cape_physics.asi, as far as it contains the material above.
